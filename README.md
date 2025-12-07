@@ -1,1 +1,1 @@
-# SQL-Cetificates
+# SQL-Certificates
